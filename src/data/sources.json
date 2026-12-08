@@ -1,0 +1,307 @@
+{
+ "_doc": "Provenance for src/data. Built by scripts/build-data.py from the local research folder. Nothing here comes from 9inningscompanion.com.",
+ "files": [
+  {
+   "id": "chance-page",
+   "title": "In-game Chance document, main page",
+   "path": "research/chances/chances.md",
+   "origin": "https://hive-fn.qpyou.cn/markup/img/tf/mlb9innings/mlb9innings17_en.html",
+   "captured": "2026-11-06",
+   "published": "2026-10-29",
+   "used_for": "packs.json",
+   "sha256": "567254828109c6258bdd4175b6215ec0f638fdd54dfbdacd3ac62b924ce55ad2"
+  },
+  {
+   "id": "sheet:Chance_297_20261029_(4)/27_Legend_Player_Pack.csv",
+   "title": "Chance workbook tab Chance_297_20261029_(4)/27_Legend_Player_Pack.csv",
+   "path": "research/chances/sheets/Chance_297_20261029_(4)/27_Legend_Player_Pack.csv",
+   "origin": "linked from https://hive-fn.qpyou.cn/markup/img/tf/mlb9innings/mlb9innings17_en.html",
+   "captured": "2026-11-06",
+   "published": null,
+   "used_for": "packs.json",
+   "sha256": "c0784b951837acced19af0e549f04024e6c94fad2e95433364c5c9680bdf91ab"
+  },
+  {
+   "id": "sheet:Chance_297_20261029_(4)/28_Legend_(Pitcher_Batter)....csv",
+   "title": "Chance workbook tab Chance_297_20261029_(4)/28_Legend_(Pitcher_Batter)....csv",
+   "path": "research/chances/sheets/Chance_297_20261029_(4)/28_Legend_(Pitcher_Batter)....csv",
+   "origin": "linked from https://hive-fn.qpyou.cn/markup/img/tf/mlb9innings/mlb9innings17_en.html",
+   "captured": "2026-11-06",
+   "published": null,
+   "used_for": "packs.json",
+   "sha256": "ec4a07d8b46e95b901bca215bab83d66aecfb82909396b1659e9d145c08fcb18"
+  },
+  {
+   "id": "sheet:Chance_295_20261001_(6)/01_ALL_Supreme_Player_Pack.csv",
+   "title": "Chance workbook tab Chance_295_20261001_(6)/01_ALL_Supreme_Player_Pack.csv",
+   "path": "research/chances/sheets/Chance_295_20261001_(6)/01_ALL_Supreme_Player_Pack.csv",
+   "origin": "linked from https://hive-fn.qpyou.cn/markup/img/tf/mlb9innings/mlb9innings17_en.html",
+   "captured": "2026-11-06",
+   "published": null,
+   "used_for": "packs.json",
+   "sha256": "b0f1e3b5eb2e146bf379596b7335cd5fd39ba3d2532461e1ecddc5c41999a69a"
+  },
+  {
+   "id": "sheet:Chance_297_20261029_(4)/37_Supreme_Player_Pack.csv",
+   "title": "Chance workbook tab Chance_297_20261029_(4)/37_Supreme_Player_Pack.csv",
+   "path": "research/chances/sheets/Chance_297_20261029_(4)/37_Supreme_Player_Pack.csv",
+   "origin": "linked from https://hive-fn.qpyou.cn/markup/img/tf/mlb9innings/mlb9innings17_en.html",
+   "captured": "2026-11-06",
+   "published": null,
+   "used_for": "packs.json",
+   "sha256": "b994ad6f456c551343c1d8811eb70fd99ae6d82c4dbb926517469fc9b7572dda"
+  },
+  {
+   "id": "sheet:Chance_297_20261029_(4)/39_2nd_Supreme_Player_Pack.csv",
+   "title": "Chance workbook tab Chance_297_20261029_(4)/39_2nd_Supreme_Player_Pack.csv",
+   "path": "research/chances/sheets/Chance_297_20261029_(4)/39_2nd_Supreme_Player_Pack.csv",
+   "origin": "linked from https://hive-fn.qpyou.cn/markup/img/tf/mlb9innings/mlb9innings17_en.html",
+   "captured": "2026-11-06",
+   "published": null,
+   "used_for": "packs.json",
+   "sha256": "44566c2b95c0420cf8c0e7bf9ce4d8edd911ae30131e8041e401d340c62fc92b"
+  },
+  {
+   "id": "sheet:Chance_297_20261029_(4)/41_3rd_Supreme_Player_Pack.csv",
+   "title": "Chance workbook tab Chance_297_20261029_(4)/41_3rd_Supreme_Player_Pack.csv",
+   "path": "research/chances/sheets/Chance_297_20261029_(4)/41_3rd_Supreme_Player_Pack.csv",
+   "origin": "linked from https://hive-fn.qpyou.cn/markup/img/tf/mlb9innings/mlb9innings17_en.html",
+   "captured": "2026-11-06",
+   "published": null,
+   "used_for": "packs.json",
+   "sha256": "c286c221cdc0911b79a18cbf0e9ba491529e6a8e8c46ea313ae29cfb251c1d19"
+  },
+  {
+   "id": "sheet:Chance_297_20261029_(4)/43_4th_Supreme_Player_Pack.csv",
+   "title": "Chance workbook tab Chance_297_20261029_(4)/43_4th_Supreme_Player_Pack.csv",
+   "path": "research/chances/sheets/Chance_297_20261029_(4)/43_4th_Supreme_Player_Pack.csv",
+   "origin": "linked from https://hive-fn.qpyou.cn/markup/img/tf/mlb9innings/mlb9innings17_en.html",
+   "captured": "2026-11-06",
+   "published": null,
+   "used_for": "packs.json",
+   "sha256": "1f87f97c7fa4d98e847e2f165084726084ce3bfb32c606c10c981741b1daac1d"
+  },
+  {
+   "id": "sheet:Chance_297_20261029_(4)/45_5th_Supreme_Player_Pack.csv",
+   "title": "Chance workbook tab Chance_297_20261029_(4)/45_5th_Supreme_Player_Pack.csv",
+   "path": "research/chances/sheets/Chance_297_20261029_(4)/45_5th_Supreme_Player_Pack.csv",
+   "origin": "linked from https://hive-fn.qpyou.cn/markup/img/tf/mlb9innings/mlb9innings17_en.html",
+   "captured": "2026-11-06",
+   "published": null,
+   "used_for": "packs.json",
+   "sha256": "c31fb0df924a88684ec5aae0ede569b660111bda782e8dd85005ca9603079d3f"
+  },
+  {
+   "id": "sheet:Chance_297_20261029_(4)/47_6th_Supreme_Player_Pack.csv",
+   "title": "Chance workbook tab Chance_297_20261029_(4)/47_6th_Supreme_Player_Pack.csv",
+   "path": "research/chances/sheets/Chance_297_20261029_(4)/47_6th_Supreme_Player_Pack.csv",
+   "origin": "linked from https://hive-fn.qpyou.cn/markup/img/tf/mlb9innings/mlb9innings17_en.html",
+   "captured": "2026-11-06",
+   "published": null,
+   "used_for": "packs.json",
+   "sha256": "16cd48e65512f3a8ee4726174bb036b2b40b43189ae91ef2557555e9ca8d97e8"
+  },
+  {
+   "id": "sheet:Chance_297_20261029_(4)/49_7th_Supreme_Player_Pack.csv",
+   "title": "Chance workbook tab Chance_297_20261029_(4)/49_7th_Supreme_Player_Pack.csv",
+   "path": "research/chances/sheets/Chance_297_20261029_(4)/49_7th_Supreme_Player_Pack.csv",
+   "origin": "linked from https://hive-fn.qpyou.cn/markup/img/tf/mlb9innings/mlb9innings17_en.html",
+   "captured": "2026-11-06",
+   "published": null,
+   "used_for": "packs.json",
+   "sha256": "15e984b38e70eea0743e3a3b05317c8f492f7d94dd97ff157c1d3e216a8aa546"
+  },
+  {
+   "id": "sheet:Chance_295_20261001_(6)/03_1st_Draft_Supreme_Player_Pack.csv",
+   "title": "Chance workbook tab Chance_295_20261001_(6)/03_1st_Draft_Supreme_Player_Pack.csv",
+   "path": "research/chances/sheets/Chance_295_20261001_(6)/03_1st_Draft_Supreme_Player_Pack.csv",
+   "origin": "linked from https://hive-fn.qpyou.cn/markup/img/tf/mlb9innings/mlb9innings17_en.html",
+   "captured": "2026-11-06",
+   "published": null,
+   "used_for": "packs.json",
+   "sha256": "ea4524a55910eb6141dcdaa260905267488e678a5edac5c74e40fe9dab2f0f9c"
+  },
+  {
+   "id": "sheet:Chance_295_20261001_(6)/05_2nd_Draft_Supreme_Player_Pack.csv",
+   "title": "Chance workbook tab Chance_295_20261001_(6)/05_2nd_Draft_Supreme_Player_Pack.csv",
+   "path": "research/chances/sheets/Chance_295_20261001_(6)/05_2nd_Draft_Supreme_Player_Pack.csv",
+   "origin": "linked from https://hive-fn.qpyou.cn/markup/img/tf/mlb9innings/mlb9innings17_en.html",
+   "captured": "2026-11-06",
+   "published": null,
+   "used_for": "packs.json",
+   "sha256": "756183ef91f67e0b9273805db1acc77a09ba10fc387aad2e1a5b0fb0d503d030"
+  },
+  {
+   "id": "sheet:Chance_295_20261001_(6)/07_3rd_Draft_Supreme_Player_Pack.csv",
+   "title": "Chance workbook tab Chance_295_20261001_(6)/07_3rd_Draft_Supreme_Player_Pack.csv",
+   "path": "research/chances/sheets/Chance_295_20261001_(6)/07_3rd_Draft_Supreme_Player_Pack.csv",
+   "origin": "linked from https://hive-fn.qpyou.cn/markup/img/tf/mlb9innings/mlb9innings17_en.html",
+   "captured": "2026-11-06",
+   "published": null,
+   "used_for": "packs.json",
+   "sha256": "3e6a3a4300f8fd3415c1f2b6619212d9a0a4fddd8efe162fcdcd84ff76c27e76"
+  },
+  {
+   "id": "sheet:Chance_295_20261001_(6)/09_4th_Draft_Supreme_Player_Pack.csv",
+   "title": "Chance workbook tab Chance_295_20261001_(6)/09_4th_Draft_Supreme_Player_Pack.csv",
+   "path": "research/chances/sheets/Chance_295_20261001_(6)/09_4th_Draft_Supreme_Player_Pack.csv",
+   "origin": "linked from https://hive-fn.qpyou.cn/markup/img/tf/mlb9innings/mlb9innings17_en.html",
+   "captured": "2026-11-06",
+   "published": null,
+   "used_for": "packs.json",
+   "sha256": "262eef4be7ad86eea58516243faadeb4cc99bfcc9507117696f71269e0efeea6"
+  },
+  {
+   "id": "sheet:Chance_295_20261001_(6)/11_5th_Draft_Supreme_Player_Pack.csv",
+   "title": "Chance workbook tab Chance_295_20261001_(6)/11_5th_Draft_Supreme_Player_Pack.csv",
+   "path": "research/chances/sheets/Chance_295_20261001_(6)/11_5th_Draft_Supreme_Player_Pack.csv",
+   "origin": "linked from https://hive-fn.qpyou.cn/markup/img/tf/mlb9innings/mlb9innings17_en.html",
+   "captured": "2026-11-06",
+   "published": null,
+   "used_for": "packs.json",
+   "sha256": "4f2f786caaf70b0d97cce4d15e79c3a9771cedb99f21813ee1eace6241c97bec"
+  },
+  {
+   "id": "sheet:Chance_295_20261001_(6)/13_6th_Draft_Supreme_Player_Pack.csv",
+   "title": "Chance workbook tab Chance_295_20261001_(6)/13_6th_Draft_Supreme_Player_Pack.csv",
+   "path": "research/chances/sheets/Chance_295_20261001_(6)/13_6th_Draft_Supreme_Player_Pack.csv",
+   "origin": "linked from https://hive-fn.qpyou.cn/markup/img/tf/mlb9innings/mlb9innings17_en.html",
+   "captured": "2026-11-06",
+   "published": null,
+   "used_for": "packs.json",
+   "sha256": "6f54d21c202f1a564a132945f58127815dc6fd0cc6f670d0857bca61ddf20c94"
+  },
+  {
+   "id": "sheet:Chance_295_20261001_(6)/15_7th_Draft_Supreme_Player_Pack.csv",
+   "title": "Chance workbook tab Chance_295_20261001_(6)/15_7th_Draft_Supreme_Player_Pack.csv",
+   "path": "research/chances/sheets/Chance_295_20261001_(6)/15_7th_Draft_Supreme_Player_Pack.csv",
+   "origin": "linked from https://hive-fn.qpyou.cn/markup/img/tf/mlb9innings/mlb9innings17_en.html",
+   "captured": "2026-11-06",
+   "published": null,
+   "used_for": "packs.json",
+   "sha256": "b1590bc350a224345ed8586f5e853fad474e8807ca4029b1af6d0e84b1d6f2da"
+  },
+  {
+   "id": "sheet:Chance_297_20261029_(4)/21_Normal_Vintage_Player_Pack.csv",
+   "title": "Chance workbook tab Chance_297_20261029_(4)/21_Normal_Vintage_Player_Pack.csv",
+   "path": "research/chances/sheets/Chance_297_20261029_(4)/21_Normal_Vintage_Player_Pack.csv",
+   "origin": "linked from https://hive-fn.qpyou.cn/markup/img/tf/mlb9innings/mlb9innings17_en.html",
+   "captured": "2026-11-06",
+   "published": null,
+   "used_for": "packs.json",
+   "sha256": "2ef91604af1db4b2d0d46c5cbfb651f79761e8993d91abf69a52242c6df55eaf"
+  },
+  {
+   "id": "sheet:Chance_297_20261029_(4)/22_Intermediate_Vintage_Player....csv",
+   "title": "Chance workbook tab Chance_297_20261029_(4)/22_Intermediate_Vintage_Player....csv",
+   "path": "research/chances/sheets/Chance_297_20261029_(4)/22_Intermediate_Vintage_Player....csv",
+   "origin": "linked from https://hive-fn.qpyou.cn/markup/img/tf/mlb9innings/mlb9innings17_en.html",
+   "captured": "2026-11-06",
+   "published": null,
+   "used_for": "packs.json",
+   "sha256": "357be2c80f7816d4edd067ea66b3d6aa8b84993b932df0f6a8739a853e8c39d9"
+  },
+  {
+   "id": "sheet:Chance_297_20261029_(4)/23_Premium_Vintage_Player_Pack.csv",
+   "title": "Chance workbook tab Chance_297_20261029_(4)/23_Premium_Vintage_Player_Pack.csv",
+   "path": "research/chances/sheets/Chance_297_20261029_(4)/23_Premium_Vintage_Player_Pack.csv",
+   "origin": "linked from https://hive-fn.qpyou.cn/markup/img/tf/mlb9innings/mlb9innings17_en.html",
+   "captured": "2026-11-06",
+   "published": null,
+   "used_for": "packs.json",
+   "sha256": "3de020a985c37f97dad0a4cecdf9ae5e40503b01478bb9b85dae112e58e7e5d3"
+  },
+  {
+   "id": "sheet:Chance_297_20261029_(4)/24_Position_Selective_Vintage....csv",
+   "title": "Chance workbook tab Chance_297_20261029_(4)/24_Position_Selective_Vintage....csv",
+   "path": "research/chances/sheets/Chance_297_20261029_(4)/24_Position_Selective_Vintage....csv",
+   "origin": "linked from https://hive-fn.qpyou.cn/markup/img/tf/mlb9innings/mlb9innings17_en.html",
+   "captured": "2026-11-06",
+   "published": null,
+   "used_for": "packs.json",
+   "sha256": "1b36a72434acb06d899721919b1141a9caa27030c478358cc80e57f753bf4f93"
+  },
+  {
+   "id": "sheet:Chance_297_20261029_(4)/25_Ultimate_Vintage_Player_Pack.csv",
+   "title": "Chance workbook tab Chance_297_20261029_(4)/25_Ultimate_Vintage_Player_Pack.csv",
+   "path": "research/chances/sheets/Chance_297_20261029_(4)/25_Ultimate_Vintage_Player_Pack.csv",
+   "origin": "linked from https://hive-fn.qpyou.cn/markup/img/tf/mlb9innings/mlb9innings17_en.html",
+   "captured": "2026-11-06",
+   "published": null,
+   "used_for": "packs.json",
+   "sha256": "3ea9087233ac047d786d0b1ca9951477586cd163251e1433c7f67488efc55a5f"
+  },
+  {
+   "id": "sheet:Chance_297_20261029_(4)/26_Diamond_Vintage_Player_Pack.csv",
+   "title": "Chance workbook tab Chance_297_20261029_(4)/26_Diamond_Vintage_Player_Pack.csv",
+   "path": "research/chances/sheets/Chance_297_20261029_(4)/26_Diamond_Vintage_Player_Pack.csv",
+   "origin": "linked from https://hive-fn.qpyou.cn/markup/img/tf/mlb9innings/mlb9innings17_en.html",
+   "captured": "2026-11-06",
+   "published": null,
+   "used_for": "packs.json",
+   "sha256": "4aba0b4336b871929a686ddeb8d90a4a1c7ba5241b95cf0e3d23e694a982948e"
+  },
+  {
+   "id": "sheet:Skill_Trainer_Option_Rates_20260330_EN/02_Skill_Trainer_Legend_Option.csv",
+   "title": "Chance workbook tab Skill_Trainer_Option_Rates_20260330_EN/02_Skill_Trainer_Legend_Option.csv",
+   "path": "research/chances/sheets/Skill_Trainer_Option_Rates_20260330_EN/02_Skill_Trainer_Legend_Option.csv",
+   "origin": "linked from https://hive-fn.qpyou.cn/markup/img/tf/mlb9innings/mlb9innings17_en.html",
+   "captured": "2026-11-06",
+   "published": null,
+   "used_for": "packs.json",
+   "sha256": "178e132dd34e9e78f785249e31a5e6b667750afe40782c613c760ccbf046d195"
+  },
+  {
+   "id": "tiers",
+   "title": "Reroll tier scoring (our analysis, agreed with Will 2026-10-14)",
+   "path": "flows/reroll/tiers.json",
+   "origin": null,
+   "captured": "2026-10-14",
+   "published": null,
+   "used_for": "tiers.json",
+   "sha256": "3399229a6a132f93f8ec333022af00a1caf94f1155ccfe1940e9b84fec69a574"
+  },
+  {
+   "id": "arsenals",
+   "title": "Pitch arsenals read from the game (v11.0.8)",
+   "path": "research/pitch-arsenals-2026-10-13.md",
+   "origin": null,
+   "captured": "2026-10-13",
+   "published": null,
+   "used_for": "arsenals.json",
+   "sha256": "7c98ce0dd9aac1fb4f508057070f524acbb4c256dcdffc127efbac47f820077d"
+  },
+  {
+   "id": "new-account-contents",
+   "title": "Contents of a new account's inbox (our reroll runs)",
+   "path": "flows/reroll/README.md",
+   "origin": null,
+   "captured": "2026-10-14",
+   "published": null,
+   "used_for": "packs.json new_account_rewards",
+   "sha256": "88077758351425c7b31a9d485523ce4412075132b2eeddf5782c9e778f8b27e6"
+  }
+ ],
+ "excluded": [
+  "research/companion-*.csv",
+  "research/skills-companion-*.md",
+  "Base OVR / Base STA columns of research/pitch-arsenals-2026-10-13.md (from 9inningscompanion.com)"
+ ],
+ "validation": {
+  "grade_packs": 38,
+  "player_packs": 23,
+  "player_rows": 3039,
+  "legend_cards": 76,
+  "supreme_cards": 117,
+  "arsenal_cards": 52,
+  "tickets": 14,
+  "unmatched_tier_names": [],
+  "unmatched_arsenal_cards": [],
+  "errors": [],
+  "warnings": [
+   "supreme-player-pack lists B.Ruth twice in the same grade (two separate cards, e.g. pitcher + batter; the sheet doesn't say which is which, kept as entries with dup=2)",
+   "info: 35 Supremes appear only in numbered/draft Supreme packs, not in the ALL Supreme pack: ['A.Beltre', 'B.Gibson', 'B.Ruth', 'C.Ripken Jr.', 'C.Young', 'D.Eckersley', 'D.Jeter', 'E.Murray', 'G.Maddux', 'H.Aaron', 'I.Rodriguez', 'J.DiMaggio', 'J.Morgan', 'K.Puckett', 'L.Brock', 'L.Walker', 'M.Mantle', 'M.Piazza', 'M.Rivera', 'M.Schmidt', 'P.Martinez', 'R.Clemens', 'R.Halladay', 'R.Henderson', 'R.Johnson', 'S.Carlton', 'S.Musial', 'S.Paige', 'S.Sosa', 'T.Gwynn', 'T.Hoffman', 'W.Johnson', 'W.Mays', 'W.Spahn', 'Y.Berra']",
+   "new-account item 'Wish Diamond Prime Pack' has no rate table in the Chance capture"
+  ]
+ }
+}

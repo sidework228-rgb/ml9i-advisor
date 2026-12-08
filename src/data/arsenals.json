@@ -1,0 +1,1182 @@
+{
+ "_doc": "Pitch arsenals of every Legend and Supreme starting pitcher, read from the game's Player Info screens (our own capture). Grades S > A > B. Relievers not scanned.",
+ "captured": "2026-10-13",
+ "game_version": "11.0.8",
+ "pitch_types": {
+  "4S": "Four-seam fastball",
+  "2S": "Two-seam fastball",
+  "CH": "Changeup",
+  "SL": "Slider",
+  "CU": "Curveball",
+  "SI": "Sinker",
+  "SPL": "Splitter",
+  "FK": "Forkball",
+  "KN": "Knuckleball",
+  "KC": "Knuckle curve",
+  "CT": "Cutter"
+ },
+ "legend": [
+  {
+   "card": "B.Gibson '68",
+   "role": "SP",
+   "pitches": [
+    {
+     "type": "4S",
+     "grade": "A"
+    },
+    {
+     "type": "CH",
+     "grade": "A"
+    },
+    {
+     "type": "SL",
+     "grade": "A"
+    },
+    {
+     "type": "CU",
+     "grade": "A"
+    },
+    {
+     "type": "SI",
+     "grade": "A"
+    }
+   ],
+   "pitch_count": 5
+  },
+  {
+   "card": "T.Seaver '71",
+   "role": "SP",
+   "pitches": [
+    {
+     "type": "4S",
+     "grade": "A"
+    },
+    {
+     "type": "CH",
+     "grade": "A"
+    },
+    {
+     "type": "SL",
+     "grade": "A"
+    },
+    {
+     "type": "CU",
+     "grade": "A"
+    },
+    {
+     "type": "SI",
+     "grade": "A"
+    }
+   ],
+   "pitch_count": 5
+  },
+  {
+   "card": "G.Maddux '95",
+   "role": "SP",
+   "pitches": [
+    {
+     "type": "2S",
+     "grade": "A"
+    },
+    {
+     "type": "CH",
+     "grade": "A"
+    },
+    {
+     "type": "SL",
+     "grade": "A"
+    },
+    {
+     "type": "CT",
+     "grade": "A"
+    },
+    {
+     "type": "SI",
+     "grade": "A"
+    }
+   ],
+   "pitch_count": 5
+  },
+  {
+   "card": "J.Smoltz '96",
+   "role": "SP",
+   "pitches": [
+    {
+     "type": "4S",
+     "grade": "A"
+    },
+    {
+     "type": "CH",
+     "grade": "A"
+    },
+    {
+     "type": "SL",
+     "grade": "A"
+    },
+    {
+     "type": "SI",
+     "grade": "B"
+    },
+    {
+     "type": "SPL",
+     "grade": "A"
+    }
+   ],
+   "pitch_count": 5
+  },
+  {
+   "card": "F.Jenkins '71",
+   "role": "SP",
+   "pitches": [
+    {
+     "type": "4S",
+     "grade": "A"
+    },
+    {
+     "type": "2S",
+     "grade": "A"
+    },
+    {
+     "type": "SL",
+     "grade": "A"
+    },
+    {
+     "type": "CU",
+     "grade": "A"
+    },
+    {
+     "type": "FK",
+     "grade": "B"
+    }
+   ],
+   "pitch_count": 5
+  },
+  {
+   "card": "L.Tiant '74",
+   "role": "SP",
+   "pitches": [
+    {
+     "type": "4S",
+     "grade": "A"
+    },
+    {
+     "type": "CH",
+     "grade": "A"
+    },
+    {
+     "type": "KN",
+     "grade": "B"
+    },
+    {
+     "type": "SL",
+     "grade": "A"
+    },
+    {
+     "type": "CU",
+     "grade": "A"
+    }
+   ],
+   "pitch_count": 5
+  },
+  {
+   "card": "E.Wynn '56",
+   "role": "SP",
+   "pitches": [
+    {
+     "type": "4S",
+     "grade": "A"
+    },
+    {
+     "type": "CH",
+     "grade": "A"
+    },
+    {
+     "type": "KN",
+     "grade": "A"
+    },
+    {
+     "type": "SL",
+     "grade": "B"
+    },
+    {
+     "type": "CU",
+     "grade": "A"
+    }
+   ],
+   "pitch_count": 5
+  },
+  {
+   "card": "D.McLain '68",
+   "role": "SP",
+   "pitches": [
+    {
+     "type": "4S",
+     "grade": "A"
+    },
+    {
+     "type": "CH",
+     "grade": "A"
+    },
+    {
+     "type": "SL",
+     "grade": "A"
+    },
+    {
+     "type": "CU",
+     "grade": "A"
+    }
+   ],
+   "pitch_count": 4
+  },
+  {
+   "card": "D.Sutton '72",
+   "role": "SP",
+   "pitches": [
+    {
+     "type": "4S",
+     "grade": "A"
+    },
+    {
+     "type": "CH",
+     "grade": "A"
+    },
+    {
+     "type": "SL",
+     "grade": "A"
+    },
+    {
+     "type": "CU",
+     "grade": "A"
+    }
+   ],
+   "pitch_count": 4
+  },
+  {
+   "card": "J.Marichal '65",
+   "role": "SP",
+   "pitches": [
+    {
+     "type": "4S",
+     "grade": "A"
+    },
+    {
+     "type": "CH",
+     "grade": "A"
+    },
+    {
+     "type": "SL",
+     "grade": "A"
+    },
+    {
+     "type": "CU",
+     "grade": "A"
+    }
+   ],
+   "pitch_count": 4
+  },
+  {
+   "card": "T.Glavine '91",
+   "role": "SP",
+   "pitches": [
+    {
+     "type": "4S",
+     "grade": "A"
+    },
+    {
+     "type": "CH",
+     "grade": "A"
+    },
+    {
+     "type": "SL",
+     "grade": "B"
+    },
+    {
+     "type": "CU",
+     "grade": "A"
+    }
+   ],
+   "pitch_count": 4
+  },
+  {
+   "card": "D.Drysdale '62",
+   "role": "SP",
+   "pitches": [
+    {
+     "type": "2S",
+     "grade": "A"
+    },
+    {
+     "type": "CH",
+     "grade": "A"
+    },
+    {
+     "type": "SL",
+     "grade": "B"
+    },
+    {
+     "type": "CU",
+     "grade": "A"
+    }
+   ],
+   "pitch_count": 4
+  },
+  {
+   "card": "C.Hunter '74",
+   "role": "SP",
+   "pitches": [
+    {
+     "type": "4S",
+     "grade": "A"
+    },
+    {
+     "type": "CH",
+     "grade": "A"
+    },
+    {
+     "type": "SL",
+     "grade": "A"
+    },
+    {
+     "type": "CU",
+     "grade": "A"
+    }
+   ],
+   "pitch_count": 4
+  },
+  {
+   "card": "G.Perry '69",
+   "role": "SP",
+   "pitches": [
+    {
+     "type": "4S",
+     "grade": "A"
+    },
+    {
+     "type": "SL",
+     "grade": "A"
+    },
+    {
+     "type": "CU",
+     "grade": "B"
+    },
+    {
+     "type": "SPL",
+     "grade": "A"
+    }
+   ],
+   "pitch_count": 4
+  },
+  {
+   "card": "W.Spahn '53",
+   "role": "SP",
+   "pitches": [
+    {
+     "type": "4S",
+     "grade": "B"
+    },
+    {
+     "type": "CH",
+     "grade": "A"
+    },
+    {
+     "type": "SL",
+     "grade": "A"
+    },
+    {
+     "type": "CU",
+     "grade": "A"
+    }
+   ],
+   "pitch_count": 4
+  },
+  {
+   "card": "C.Kershaw '16",
+   "role": "SP",
+   "pitches": [
+    {
+     "type": "4S",
+     "grade": "A"
+    },
+    {
+     "type": "SL",
+     "grade": "A"
+    },
+    {
+     "type": "CU",
+     "grade": "A"
+    }
+   ],
+   "pitch_count": 3
+  },
+  {
+   "card": "P.Alexander '15",
+   "role": "SP",
+   "pitches": [
+    {
+     "type": "4S",
+     "grade": "A"
+    },
+    {
+     "type": "CH",
+     "grade": "A"
+    },
+    {
+     "type": "CU",
+     "grade": "A"
+    }
+   ],
+   "pitch_count": 3
+  },
+  {
+   "card": "C.Mathewson '08",
+   "role": "SP",
+   "pitches": [
+    {
+     "type": "4S",
+     "grade": "A"
+    },
+    {
+     "type": "CH",
+     "grade": "S"
+    },
+    {
+     "type": "CU",
+     "grade": "A"
+    }
+   ],
+   "pitch_count": 3
+  },
+  {
+   "card": "N.Ryan '73",
+   "role": "SP",
+   "pitches": [
+    {
+     "type": "4S",
+     "grade": "A"
+    },
+    {
+     "type": "CH",
+     "grade": "B"
+    },
+    {
+     "type": "CU",
+     "grade": "A"
+    }
+   ],
+   "pitch_count": 3
+  },
+  {
+   "card": "B.Feller '46",
+   "role": "SP",
+   "pitches": [
+    {
+     "type": "4S",
+     "grade": "A"
+    },
+    {
+     "type": "SL",
+     "grade": "B"
+    },
+    {
+     "type": "CU",
+     "grade": "A"
+    }
+   ],
+   "pitch_count": 3
+  },
+  {
+   "card": "B.Blyleven '73",
+   "role": "SP",
+   "pitches": [
+    {
+     "type": "4S",
+     "grade": "A"
+    },
+    {
+     "type": "CH",
+     "grade": "A"
+    },
+    {
+     "type": "CU",
+     "grade": "A"
+    }
+   ],
+   "pitch_count": 3
+  },
+  {
+   "card": "J.Palmer '75",
+   "role": "SP",
+   "pitches": [
+    {
+     "type": "4S",
+     "grade": "A"
+    },
+    {
+     "type": "SL",
+     "grade": "A"
+    },
+    {
+     "type": "CU",
+     "grade": "A"
+    }
+   ],
+   "pitch_count": 3
+  },
+  {
+   "card": "C.Hubbell '33",
+   "role": "SP",
+   "pitches": [
+    {
+     "type": "4S",
+     "grade": "A"
+    },
+    {
+     "type": "CH",
+     "grade": "A"
+    },
+    {
+     "type": "CU",
+     "grade": "A"
+    }
+   ],
+   "pitch_count": 3
+  },
+  {
+   "card": "R.Roberts '52",
+   "role": "SP",
+   "pitches": [
+    {
+     "type": "4S",
+     "grade": "A"
+    },
+    {
+     "type": "CU",
+     "grade": "A"
+    },
+    {
+     "type": "SI",
+     "grade": "B"
+    }
+   ],
+   "pitch_count": 3
+  },
+  {
+   "card": "D.Dean '34",
+   "role": "SP",
+   "pitches": [
+    {
+     "type": "4S",
+     "grade": "A"
+    },
+    {
+     "type": "CH",
+     "grade": "B"
+    },
+    {
+     "type": "CU",
+     "grade": "A"
+    }
+   ],
+   "pitch_count": 3
+  },
+  {
+   "card": "L.Grove '35",
+   "role": "SP",
+   "pitches": [
+    {
+     "type": "4S",
+     "grade": "A"
+    },
+    {
+     "type": "CU",
+     "grade": "A"
+    },
+    {
+     "type": "FK",
+     "grade": "B"
+    }
+   ],
+   "pitch_count": 3
+  }
+ ],
+ "supreme": [
+  {
+   "card": "C.Kershaw",
+   "role": "SP",
+   "pitches": [
+    {
+     "type": "4S",
+     "grade": "A"
+    },
+    {
+     "type": "CH",
+     "grade": "B"
+    },
+    {
+     "type": "SL",
+     "grade": "A"
+    },
+    {
+     "type": "CU",
+     "grade": "A"
+    },
+    {
+     "type": "SPL",
+     "grade": "B"
+    }
+   ],
+   "pitch_count": 5
+  },
+  {
+   "card": "T.Seaver",
+   "role": "SP",
+   "pitches": [
+    {
+     "type": "4S",
+     "grade": "A"
+    },
+    {
+     "type": "CH",
+     "grade": "A"
+    },
+    {
+     "type": "SL",
+     "grade": "A"
+    },
+    {
+     "type": "CU",
+     "grade": "A"
+    },
+    {
+     "type": "SI",
+     "grade": "A"
+    }
+   ],
+   "pitch_count": 5
+  },
+  {
+   "card": "J.Smoltz",
+   "role": "SP",
+   "pitches": [
+    {
+     "type": "4S",
+     "grade": "A"
+    },
+    {
+     "type": "CH",
+     "grade": "A"
+    },
+    {
+     "type": "SL",
+     "grade": "A"
+    },
+    {
+     "type": "CU",
+     "grade": "A"
+    },
+    {
+     "type": "SPL",
+     "grade": "A"
+    }
+   ],
+   "pitch_count": 5
+  },
+  {
+   "card": "M.Mussina",
+   "role": "SP",
+   "pitches": [
+    {
+     "type": "4S",
+     "grade": "A"
+    },
+    {
+     "type": "2S",
+     "grade": "A"
+    },
+    {
+     "type": "CH",
+     "grade": "A"
+    },
+    {
+     "type": "SL",
+     "grade": "A"
+    },
+    {
+     "type": "KC",
+     "grade": "A"
+    }
+   ],
+   "pitch_count": 5
+  },
+  {
+   "card": "T.Lincecum",
+   "role": "SP",
+   "pitches": [
+    {
+     "type": "4S",
+     "grade": "A"
+    },
+    {
+     "type": "2S",
+     "grade": "A"
+    },
+    {
+     "type": "CH",
+     "grade": "A"
+    },
+    {
+     "type": "SL",
+     "grade": "A"
+    },
+    {
+     "type": "CU",
+     "grade": "A"
+    }
+   ],
+   "pitch_count": 5
+  },
+  {
+   "card": "G.Perry",
+   "role": "SP",
+   "pitches": [
+    {
+     "type": "4S",
+     "grade": "A"
+    },
+    {
+     "type": "SL",
+     "grade": "A"
+    },
+    {
+     "type": "CU",
+     "grade": "B"
+    },
+    {
+     "type": "SI",
+     "grade": "A"
+    },
+    {
+     "type": "SPL",
+     "grade": "A"
+    }
+   ],
+   "pitch_count": 5
+  },
+  {
+   "card": "E.Wynn",
+   "role": "SP",
+   "pitches": [
+    {
+     "type": "4S",
+     "grade": "A"
+    },
+    {
+     "type": "CH",
+     "grade": "A"
+    },
+    {
+     "type": "KN",
+     "grade": "A"
+    },
+    {
+     "type": "SL",
+     "grade": "B"
+    },
+    {
+     "type": "CU",
+     "grade": "A"
+    }
+   ],
+   "pitch_count": 5
+  },
+  {
+   "card": "D.Gooden",
+   "role": "SP",
+   "pitches": [
+    {
+     "type": "4S",
+     "grade": "A"
+    },
+    {
+     "type": "CU",
+     "grade": "A"
+    }
+   ],
+   "pitch_count": 2
+  },
+  {
+   "card": "B.Feller",
+   "role": "SP",
+   "pitches": [
+    {
+     "type": "4S",
+     "grade": "A"
+    },
+    {
+     "type": "CH",
+     "grade": "B"
+    },
+    {
+     "type": "SL",
+     "grade": "A"
+    },
+    {
+     "type": "CU",
+     "grade": "A"
+    }
+   ],
+   "pitch_count": 4
+  },
+  {
+   "card": "C.Hunter",
+   "role": "SP",
+   "pitches": [
+    {
+     "type": "4S",
+     "grade": "A"
+    },
+    {
+     "type": "CH",
+     "grade": "A"
+    },
+    {
+     "type": "SL",
+     "grade": "A"
+    },
+    {
+     "type": "CU",
+     "grade": "B"
+    }
+   ],
+   "pitch_count": 4
+  },
+  {
+   "card": "D.Drysdale",
+   "role": "SP",
+   "pitches": [
+    {
+     "type": "2S",
+     "grade": "A"
+    },
+    {
+     "type": "CH",
+     "grade": "A"
+    },
+    {
+     "type": "SL",
+     "grade": "A"
+    },
+    {
+     "type": "CU",
+     "grade": "A"
+    }
+   ],
+   "pitch_count": 4
+  },
+  {
+   "card": "D.Sutton",
+   "role": "SP",
+   "pitches": [
+    {
+     "type": "4S",
+     "grade": "A"
+    },
+    {
+     "type": "CH",
+     "grade": "B"
+    },
+    {
+     "type": "SL",
+     "grade": "A"
+    },
+    {
+     "type": "CU",
+     "grade": "A"
+    }
+   ],
+   "pitch_count": 4
+  },
+  {
+   "card": "J.Marichal",
+   "role": "SP",
+   "pitches": [
+    {
+     "type": "4S",
+     "grade": "A"
+    },
+    {
+     "type": "CH",
+     "grade": "A"
+    },
+    {
+     "type": "SL",
+     "grade": "A"
+    },
+    {
+     "type": "CU",
+     "grade": "A"
+    }
+   ],
+   "pitch_count": 4
+  },
+  {
+   "card": "P.Alexander",
+   "role": "SP",
+   "pitches": [
+    {
+     "type": "4S",
+     "grade": "A"
+    },
+    {
+     "type": "CH",
+     "grade": "A"
+    },
+    {
+     "type": "SL",
+     "grade": "A"
+    },
+    {
+     "type": "CU",
+     "grade": "A"
+    }
+   ],
+   "pitch_count": 4
+  },
+  {
+   "card": "T.Glavine",
+   "role": "SP",
+   "pitches": [
+    {
+     "type": "4S",
+     "grade": "A"
+    },
+    {
+     "type": "CH",
+     "grade": "A"
+    },
+    {
+     "type": "SL",
+     "grade": "B"
+    },
+    {
+     "type": "CU",
+     "grade": "A"
+    }
+   ],
+   "pitch_count": 4
+  },
+  {
+   "card": "W.Ford",
+   "role": "SP",
+   "pitches": [
+    {
+     "type": "4S",
+     "grade": "A"
+    },
+    {
+     "type": "CH",
+     "grade": "A"
+    },
+    {
+     "type": "SL",
+     "grade": "B"
+    },
+    {
+     "type": "CU",
+     "grade": "A"
+    }
+   ],
+   "pitch_count": 4
+  },
+  {
+   "card": "B.Blyleven",
+   "role": "SP",
+   "pitches": [
+    {
+     "type": "4S",
+     "grade": "A"
+    },
+    {
+     "type": "CH",
+     "grade": "A"
+    },
+    {
+     "type": "CU",
+     "grade": "A"
+    }
+   ],
+   "pitch_count": 3
+  },
+  {
+   "card": "B.Lemon",
+   "role": "SP",
+   "pitches": [
+    {
+     "type": "SL",
+     "grade": "A"
+    },
+    {
+     "type": "CU",
+     "grade": "A"
+    },
+    {
+     "type": "SI",
+     "grade": "B"
+    }
+   ],
+   "pitch_count": 3
+  },
+  {
+   "card": "C.Hubbell",
+   "role": "SP",
+   "pitches": [
+    {
+     "type": "4S",
+     "grade": "A"
+    },
+    {
+     "type": "CH",
+     "grade": "A"
+    },
+    {
+     "type": "CU",
+     "grade": "A"
+    }
+   ],
+   "pitch_count": 3
+  },
+  {
+   "card": "C.Mathewson",
+   "role": "SP",
+   "pitches": [
+    {
+     "type": "4S",
+     "grade": "A"
+    },
+    {
+     "type": "CH",
+     "grade": "A"
+    },
+    {
+     "type": "CU",
+     "grade": "A"
+    }
+   ],
+   "pitch_count": 3
+  },
+  {
+   "card": "D.Dean",
+   "role": "SP",
+   "pitches": [
+    {
+     "type": "4S",
+     "grade": "A"
+    },
+    {
+     "type": "CH",
+     "grade": "A"
+    },
+    {
+     "type": "CU",
+     "grade": "A"
+    }
+   ],
+   "pitch_count": 3
+  },
+  {
+   "card": "J.Palmer",
+   "role": "SP",
+   "pitches": [
+    {
+     "type": "4S",
+     "grade": "A"
+    },
+    {
+     "type": "SL",
+     "grade": "A"
+    },
+    {
+     "type": "CU",
+     "grade": "A"
+    }
+   ],
+   "pitch_count": 3
+  },
+  {
+   "card": "L.Grove",
+   "role": "SP",
+   "pitches": [
+    {
+     "type": "4S",
+     "grade": "A"
+    },
+    {
+     "type": "CU",
+     "grade": "A"
+    },
+    {
+     "type": "FK",
+     "grade": "A"
+    }
+   ],
+   "pitch_count": 3
+  },
+  {
+   "card": "N.Ryan",
+   "role": "SP",
+   "pitches": [
+    {
+     "type": "4S",
+     "grade": "S"
+    },
+    {
+     "type": "CH",
+     "grade": "B"
+    },
+    {
+     "type": "CU",
+     "grade": "A"
+    }
+   ],
+   "pitch_count": 3
+  },
+  {
+   "card": "P.Niekro",
+   "role": "SP",
+   "pitches": [
+    {
+     "type": "4S",
+     "grade": "A"
+    },
+    {
+     "type": "KN",
+     "grade": "A"
+    },
+    {
+     "type": "SL",
+     "grade": "A"
+    }
+   ],
+   "pitch_count": 3
+  },
+  {
+   "card": "R.Roberts",
+   "role": "SP",
+   "pitches": [
+    {
+     "type": "4S",
+     "grade": "A"
+    },
+    {
+     "type": "CU",
+     "grade": "A"
+    },
+    {
+     "type": "SI",
+     "grade": "B"
+    }
+   ],
+   "pitch_count": 3
+  }
+ ]
+}

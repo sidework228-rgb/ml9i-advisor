@@ -1,0 +1,76 @@
+/* Pitch arsenals tool. Scoped to #tool-arsenal. */
+#tool-arsenal { --ars-s: #9a6a00; --ars-s-bg: #fdf0c8; --ars-a: #1d6b3a; --ars-a-bg: #dcf2e3; --ars-b: #5b6575; --ars-b-bg: #eceff3; --ars-chip: #f3f5f8; }
+@media (prefers-color-scheme: dark) {
+  #tool-arsenal { --ars-s: #f2c75c; --ars-s-bg: #3b2f0e; --ars-a: #7fd69e; --ars-a-bg: #15301f; --ars-b: #a9b3c2; --ars-b-bg: #263040; --ars-chip: #1c2533; }
+}
+
+.ars-info { border-left: 3px solid var(--accent); padding: 2px 0 2px 12px; margin-bottom: 16px; }
+.ars-info p { margin: 0 0 6px; }
+.ars-info p.muted { font-size: 0.875rem; }
+
+.ars-controls { display: flex; flex-wrap: wrap; gap: 12px 16px; align-items: flex-end; margin-bottom: 8px; }
+.ars-field { display: flex; flex-direction: column; gap: 4px; }
+.ars-field-search { flex: 1 1 100%; }
+.ars-label { font-size: 0.75rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+.ars-search, .ars-select { font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; padding: 8px 10px; min-height: 40px; }
+.ars-search { width: 100%; }
+.ars-seg { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.ars-seg-btn { font: inherit; font-size: 0.9rem; background: var(--bg); color: var(--text); border: 0; border-left: 1px solid var(--line); padding: 8px 12px; min-height: 40px; min-width: 40px; cursor: pointer; }
+.ars-seg-btn:first-child { border-left: 0; }
+.ars-seg-btn[aria-pressed="true"] { background: var(--brand); color: #fff; font-weight: 600; }
+.ars-status { font-size: 0.875rem; margin: 4px 0 8px; }
+
+.ars-table-wrap { overflow-x: auto; }
+.ars-table { width: 100%; border-collapse: collapse; }
+.ars-table th { text-align: left; font-size: 0.8rem; color: var(--muted); border-bottom: 2px solid var(--line); padding: 6px 8px; white-space: nowrap; }
+.ars-table td { padding: 10px 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.ars-table .num { text-align: center; }
+.ars-sort { font: inherit; font-weight: 600; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+.ars-sort::after { content: " ↕"; opacity: 0.4; }
+th[aria-sort="ascending"] .ars-sort::after { content: " ↑"; opacity: 1; }
+th[aria-sort="descending"] .ars-sort::after { content: " ↓"; opacity: 1; }
+th[aria-sort] { color: var(--text); }
+
+.ars-card { font-weight: 600; display: block; }
+.ars-diff { display: block; font-size: 0.78rem; color: var(--muted); }
+.ars-tag { display: inline-block; font-size: 0.75rem; font-weight: 600; padding: 2px 8px; border-radius: 999px; border: 1px solid var(--line); }
+.ars-tag-legend { background: var(--ars-s-bg); color: var(--ars-s); border-color: transparent; }
+.ars-tag-supreme { background: var(--brand); color: #fff; border-color: var(--muted); }
+.ars-count-badge { display: inline-flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; font-weight: 700; background: var(--ars-chip); border: 1px solid var(--line); }
+.ars-count-5, .ars-count-2 { background: var(--accent); color: var(--accent-ink); border-color: transparent; }
+.ars-count-label { display: none; }
+.ars-skill { display: block; font-size: 0.7rem; color: var(--muted); margin-top: 2px; white-space: nowrap; }
+
+.ars-pitches { display: flex; flex-wrap: wrap; gap: 6px; }
+.ars-pitch { display: inline-flex; align-items: center; gap: 6px; background: var(--ars-chip); border: 1px solid var(--line); border-radius: 999px; padding: 2px 3px 2px 10px; font-size: 0.85rem; white-space: nowrap; }
+.ars-grade { display: inline-flex; align-items: center; justify-content: center; min-width: 22px; height: 22px; border-radius: 999px; font-weight: 700; font-size: 0.78rem; }
+.ars-grade-S { background: var(--ars-s-bg); color: var(--ars-s); box-shadow: inset 0 0 0 1px var(--ars-s); }
+.ars-grade-A { background: var(--ars-a-bg); color: var(--ars-a); }
+.ars-grade-B { background: var(--ars-b-bg); color: var(--ars-b); }
+.ars-empty { text-align: center; color: var(--muted); padding: 24px 8px; }
+.ars-abbr { font-size: 0.8rem; margin: 12px 0 0; }
+
+/* Wide screens: hide the sort dropdown (headers sort). */
+@media (min-width: 720px) {
+  .ars-field-search { flex: 1 1 220px; }
+  .ars-field-sort { display: none; }
+}
+
+/* Narrow screens: one card per pitcher. */
+@media (max-width: 719px) {
+  .ars-table thead { display: none; }
+  .ars-table, .ars-table tbody { display: block; }
+  .ars-table tr.ars-row { display: grid; grid-template-columns: 1fr auto; gap: 6px 10px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+  .ars-table td { display: block; padding: 0; border: 0; }
+  .ars-name { grid-column: 1; grid-row: 1; }
+  .ars-version { grid-column: 2; grid-row: 1; text-align: right; }
+  .ars-table td.ars-count { grid-column: 1 / -1; grid-row: 2; text-align: left; display: flex; align-items: center; gap: 6px; }
+  .ars-count-badge { width: 24px; height: 24px; font-size: 0.85rem; }
+  .ars-count-label { display: inline; font-size: 0.85rem; color: var(--muted); margin-left: -2px; }
+  .ars-skill { display: inline; margin: 0 0 0 4px; font-size: 0.75rem; }
+  .ars-skill::before { content: "· "; }
+  .ars-pitches { grid-column: 1 / -1; grid-row: 3; display: flex !important; }
+  .ars-table-wrap { overflow: visible; }
+  .ars-field-select { flex: 1 1 40%; min-width: 0; }
+  .ars-field-select .ars-select { width: 100%; }
+}

@@ -1,0 +1,66 @@
+/* Keep-or-reroll tab. Uses the site variables from src/styles.css. */
+.rr-layout { display: grid; gap: 20px; }
+.rr-layout > * { min-width: 0; }
+@media (min-width: 820px) {
+  .rr-layout { grid-template-columns: minmax(0, 1fr) 320px; align-items: start; }
+  .rr-result { position: sticky; top: 12px; }
+}
+
+.rr-form { display: grid; gap: 12px; }
+.rr-item { border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; }
+.rr-item h2 { margin: 0; font-size: 1rem; }
+.rr-hint { margin: 2px 0 10px; color: var(--muted); font-size: 0.85rem; }
+.rr-sublabel { display: block; font-size: 0.8rem; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; margin-bottom: 4px; padding: 0; }
+
+.rr-picker { margin-bottom: 10px; }
+.rr-picker-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.rr-picker input { flex: 1 1 220px; min-width: 0; font: inherit; padding: 8px 10px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); color: var(--text); }
+.rr-picker input:focus { outline: 2px solid var(--link); outline-offset: 1px; }
+.rr-status { font-size: 0.85rem; font-weight: 600; white-space: nowrap; }
+.rr-status:empty { display: none; }
+.rr-tier-S, .rr-tier-A, .rr-tier-none { padding: 2px 8px; border-radius: 999px; }
+.rr-tier-S { background: #1d7a3a; color: #fff; }
+.rr-tier-A { background: #2f6fbf; color: #fff; }
+.rr-tier-none { background: var(--line); color: var(--muted); }
+.rr-warn { color: #a4400f; }
+@media (prefers-color-scheme: dark) { .rr-warn { color: #ffb38a; } }
+
+.rr-seg { border: 0; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.rr-seg legend { width: 100%; float: left; }
+.rr-seg label { position: relative; }
+.rr-seg input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+.rr-seg span { display: inline-block; min-width: 44px; text-align: center; padding: 7px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); font-weight: 600; font-size: 0.9rem; }
+.rr-seg input:checked + span { background: var(--link); color: var(--surface); border-color: var(--link); }
+.rr-seg input:focus-visible + span { outline: 2px solid var(--link); outline-offset: 1px; }
+.rr-vin-legend { margin-top: 10px; }
+
+.rr-actions { display: flex; justify-content: flex-end; }
+.rr-reset { font: inherit; font-size: 0.9rem; background: none; border: 1px solid var(--line); border-radius: 6px; padding: 6px 12px; color: var(--muted); cursor: pointer; }
+
+.rr-result { border: 1px solid var(--line); border-radius: 8px; padding: 14px; font-size: 0.92rem; }
+.rr-result h3 { font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin: 16px 0 6px; }
+.rr-verdict { border-radius: 8px; padding: 12px; text-align: center; color: #fff; }
+.rr-keep { background: #1d7a3a; }
+.rr-reroll { background: #8a2432; }
+.rr-verdict-word { font-size: 1.8rem; font-weight: 800; line-height: 1.1; }
+.rr-verdict-score { font-weight: 600; opacity: 0.92; }
+.rr-missing { margin: 8px 0 0; color: var(--muted); font-size: 0.85rem; }
+
+.rr-reasons { list-style: none; margin: 0; padding: 0; }
+.rr-reasons li { display: flex; gap: 8px; padding: 3px 0; }
+.rr-pts { flex: 0 0 2.2em; font-weight: 700; text-align: right; }
+.rr-scored .rr-pts { color: #1d7a3a; }
+@media (prefers-color-scheme: dark) { .rr-scored .rr-pts { color: #6fd08f; } }
+.rr-zero { color: var(--muted); }
+
+.rr-odds { margin: 0; display: grid; gap: 2px; }
+.rr-odds dt { color: var(--muted); }
+.rr-odds dd { margin: 0 0 6px; font-weight: 700; font-size: 1.05rem; }
+
+.rr-dist { width: 100%; border-collapse: collapse; margin-top: 6px; font-variant-numeric: tabular-nums; }
+.rr-dist caption { text-align: left; font-size: 0.8rem; color: var(--muted); padding-bottom: 4px; }
+.rr-dist th, .rr-dist td { text-align: left; padding: 3px 6px; border-bottom: 1px solid var(--line); }
+.rr-dist td:last-child, .rr-dist th:last-child { text-align: right; }
+.rr-keeprow td:first-child { box-shadow: inset 3px 0 0 #1d7a3a; }
+.rr-you { background: color-mix(in srgb, var(--link) 14%, transparent); font-weight: 700; }
+.rr-foot { margin: 12px 0 0; font-size: 0.78rem; color: var(--muted); }

@@ -1,0 +1,84 @@
+{
+ "_doc": "Our own reroll tier scoring (not Com2uS data). Card names follow the in-game Chance sheets. Points are per new-account reroll; see rules.",
+ "legend": {
+  "S": [
+   "B.Gibson '68",
+   "T.Seaver '71"
+  ],
+  "A": [
+   "F.Jenkins '71",
+   "D.McLain '68",
+   "D.Sutton '72",
+   "G.Maddux '95",
+   "J.Smoltz '96"
+  ]
+ },
+ "supreme": {
+  "S": [
+   "L.Gehrig",
+   "F.Thomas",
+   "M.Ott",
+   "R.Hornsby",
+   "T.Cobb"
+  ],
+  "A": [
+   "W.Boggs",
+   "M.McGwire",
+   "J.Robinson",
+   "E.Martinez",
+   "J.Bagwell",
+   "J.Foxx",
+   "T.Speaker",
+   "L.Boudreau",
+   "C.Jones",
+   "G.Brett",
+   "A.Kaline",
+   "T.Raines",
+   "G.Sheffield",
+   "R.Kiner",
+   "W.McCovey",
+   "H.Killebrew",
+   "B.Larkin",
+   "C.Kershaw",
+   "T.Seaver",
+   "J.Smoltz",
+   "D.Gooden",
+   "R.Carew",
+   "D.Snider",
+   "B.Williams",
+   "J.Thome",
+   "J.Mauer",
+   "V.Guerrero",
+   "D.Winfield",
+   "C.Biggio",
+   "P.Molitor",
+   "R.Sandberg",
+   "A.Trammell",
+   "O.Smith"
+  ]
+ },
+ "points": {
+  "S_tier_legend_or_supreme": 2,
+  "A_tier_legend_or_supreme": 1,
+  "vintage_pack_gives_legend": 1,
+  "legend_or_supreme_is_diamond_grade": 1,
+  "ultimate_ticket_gives_diamond_trainer": 1,
+  "diamond_skill_trainer_level_III": 1
+ },
+ "pause_at_points": 3,
+ "rules": {
+  "S_tier_legend_or_supreme": "The Legend (from the Legend pack or the Ultimate Vintage pack) or the Supreme is S-tier; each card counts separately",
+  "A_tier_legend_or_supreme": "The Legend or the Supreme is A-tier",
+  "vintage_pack_gives_legend": "The Ultimate Vintage Player Pack gives a Legend",
+  "legend_or_supreme_is_diamond_grade": "Any Legend or Supreme pulled is Diamond grade",
+  "ultimate_ticket_gives_diamond_trainer": "The Ultimate Skill Trainer Recruit Ticket gives a Diamond skill trainer",
+  "diamond_skill_trainer_level_III": "The Diamond Skill Trainer Recruit Ticket gives a level III (Legend Option III) trainer"
+ },
+ "new_account_packs": {
+  "legend": "legend-player-pack",
+  "supreme": "all-supreme-player-pack",
+  "vintage": "ultimate-vintage-player-pack",
+  "diamond_skill_trainer_ticket": "diamond-skill-trainer-recruit-ticket",
+  "ultimate_skill_trainer_ticket": "ultimate-skill-trainer-recruit-ticket"
+ }
+}
