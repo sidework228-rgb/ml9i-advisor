@@ -12,9 +12,9 @@ export const KOFI_LABEL = 'Tip $3 on Ko-fi';
  * (no network script). To switch on AdSense later: set enabled, client (ca-pub-…) and slot.
  */
 export const AD = {
-  enabled: false,
-  client: '', // e.g. 'ca-pub-0000000000000000'
-  slot: '', // AdSense ad unit id
+  enabled: true,
+  client: 'ca-pub-9731248979992415',
+  slot: '3043590874', // responsive display unit, pinned to the slot's fixed size in styles.css
 } as const;
 
 export const UNOFFICIAL_NOTICE =

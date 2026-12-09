@@ -16,20 +16,19 @@ export function createAdSlot(): HTMLElement {
     return slot;
   }
 
-  // AdSense unit (used once AD is configured). The loader script is added once per page.
-  if (!document.querySelector('script[data-adsense-loader]')) {
+  // AdSense unit. index.html already loads adsbygoogle.js (AdSense wants it in <head>); add it
+  // here only if it is missing, so it is never loaded twice.
+  if (!document.querySelector('script[src*="adsbygoogle.js"]')) {
     const s = document.createElement('script');
     s.async = true;
     s.src = `https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${encodeURIComponent(AD.client)}`;
     s.crossOrigin = 'anonymous';
-    s.dataset.adsenseLoader = '';
     document.head.append(s);
   }
   const ins = document.createElement('ins');
   ins.className = 'adsbygoogle';
-  ins.style.display = 'block';
-  ins.style.width = '100%';
-  ins.style.height = '100%';
+  // Fixed size, set in styles.css (.ad-slot .adsbygoogle), and no data-ad-format: this is how
+  // AdSense pins a responsive unit to an exact size, so it can't grow past the reserved box.
   ins.dataset.adClient = AD.client;
   ins.dataset.adSlot = AD.slot;
   slot.append(ins);

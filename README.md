@@ -60,8 +60,12 @@ cleanup function. Import data with `import x from '../../data/<file>.json'`.
 
 ## Ads
 
-AdSense (later): set `AD.enabled`, `AD.client`, `AD.slot` in `src/config.ts`. The slot is a fixed
-320×100 (phones) / 728×90 (≥768px) box, so a unit drops in without layout shift.
+AdSense publisher `ca-pub-9731248979992415`, ad unit `3043590874` (responsive display unit), set in
+`AD` in `src/config.ts`. `index.html` carries the verification meta tag and loads `adsbygoogle.js`.
+The slot is a fixed 320×100 (phones) / 728×90 (≥768px) box, and the `<ins>` is pinned to the same
+size in `styles.css` (no `data-ad-format`), so the unit can't grow past it and causes no layout shift.
+The AdSense site is the domain root `sidework228-rgb.github.io`; its `ads.txt` lives in the separate
+user-site repo (files in `root-site/`). Set `AD.enabled` to false to go back to the placeholder.
 
 ## Rules
 
